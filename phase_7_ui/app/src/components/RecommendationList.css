@@ -1,0 +1,62 @@
+.rec-section {
+  margin-top: 2rem;
+}
+
+.rec-section-header {
+  margin-bottom: 1rem;
+}
+
+.rec-section-header h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.rec-summary {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.llm-fallback-banner {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #fff8e1;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: #f57c00;
+}
+
+.rec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.25rem;
+}
+
+.rec-empty {
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.rec-empty-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.rec-empty-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 480px) {
+  .rec-grid {
+    grid-template-columns: 1fr;
+  }
+}

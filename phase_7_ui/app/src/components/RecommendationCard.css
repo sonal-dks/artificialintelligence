@@ -1,0 +1,82 @@
+.rec-card {
+  background: var(--bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  transition: box-shadow 0.2s;
+}
+
+.rec-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.rec-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.rec-card-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.rec-rank {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--zomato-red);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.rec-name {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.rec-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.badge {
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge.rating {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.badge.price {
+  background: var(--bg-soft);
+  color: var(--text-muted);
+}
+
+.rec-location {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.rec-cuisines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.cuisine-tag {
+  padding: 0.2rem 0.5rem;
+  background: var(--bg-soft);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
